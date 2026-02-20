@@ -1,0 +1,2 @@
+[console_scripts]
+htacli = htacli.__main__:hta_CLI

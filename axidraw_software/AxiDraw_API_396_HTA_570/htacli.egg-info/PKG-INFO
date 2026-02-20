@@ -1,0 +1,79 @@
+Metadata-Version: 2.4
+Name: htacli
+Version: 5.7.0
+Summary: Hershey Advanced CLI and Python API
+Author-email: "Windell H. Oskay" <windell@evilmadscientist.com>
+Maintainer-email: Evil Mad Science LLC <contact@evilmadscientist.com>
+Project-URL: AxiDraw CLI API documentation, https://axidraw.com/doc/cli_api/'
+Project-URL: AxiDraw Python API documentation, https://axidraw.com/doc/cli_api/
+Project-URL: About AxiDraw, https://axidraw.com/
+Project-URL: A project by, https://shop.evilmadscientist.com
+Classifier: Development Status :: 5 - Production/Stable
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Classifier: Programming Language :: Python :: 3 :: Only
+Requires-Python: >=3.8
+Description-Content-Type: text/plain
+Requires-Dist: ink_extensions>=1.3.2
+Requires-Dist: lxml>=4.9.3
+Requires-Dist: plotink>=1.8.0
+Requires-Dist: requests
+Requires-Dist: hersheyadvanced@ file:///home/joecarort/axidraw_and_gimp/axidraw_software/AxiDraw_API_396_HTA_570/prebuilt_dependencies/hersheyadvanced-5.7.0-py2.py3-none-any.whl
+Provides-Extra: dev
+Requires-Dist: coverage; extra == "dev"
+Requires-Dist: mock; extra == "dev"
+Requires-Dist: pyfakefs; extra == "dev"
+Provides-Extra: test
+Requires-Dist: coverage; extra == "test"
+Requires-Dist: mock; extra == "test"
+Requires-Dist: pyfakefs; extra == "test"
+Dynamic: requires-dist
+
+Stand-alone command line interface and python API for 
+Hershey-Advanced software from Evil Mad Science LLC
+
+Hershey Advanced is a full-featured commercial font-rendering software packagethat replaces basic and flowed text in an SVG document with rendered single stroke paths from SVG fonts in handwriting like styles. 
+
+----------
+
+Supported on python 3.8+, Mac, Windows, and Linux.
+
+----------
+
+This directory contains the following items, in addition to the main software package:
+
+documentation/                    - API documentation in HTML format
+
+Installation.txt                  - Installation documentation
+
+examples_py_hta/                  - Example python scripts
+
+examples_config/                  - Example configuration file
+
+test/assets/HTA_trivial.svg       - Sample SVG file that can be rendered
+----------
+
+Documentation and usage:
+
+For detailed documentation, please refer to the included HTML documentation:
+
+    documentation/hta_cli.html (for the CLI)
+    documentation/hta_python.html (for the Python API)
+
+For each, see the "Quick start" section for simple examples.
+
+----------
+
+Licensing:
+
+Hershey Advanced Software and API Documentation, Copyright 2024, Windell H. Oskay, Evil Mad Science LLC, all rights reserved. 
+
+Hershey Advanced and its API versions (hta, htacli) are a commercial software packages
+that may not be distributed except under license from Evil Mad Science LLC.
+
+The example scripts included with the Hershey Advanced distribution -- those located in the "examples_py_hta" directory of the download -- are licensed under the MIT license. 
+

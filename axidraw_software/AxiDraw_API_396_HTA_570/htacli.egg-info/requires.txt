@@ -1,0 +1,15 @@
+ink_extensions>=1.3.2
+lxml>=4.9.3
+plotink>=1.8.0
+requests
+hersheyadvanced@ file:///home/joecarort/axidraw_and_gimp/axidraw_software/AxiDraw_API_396_HTA_570/prebuilt_dependencies/hersheyadvanced-5.7.0-py2.py3-none-any.whl
+
+[dev]
+coverage
+mock
+pyfakefs
+
+[test]
+coverage
+mock
+pyfakefs

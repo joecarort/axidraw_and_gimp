@@ -1,0 +1,103 @@
+Hershey Advanced API Change Log
+
+This document notes changes that affect the APIs. It does not cover all internal changes nor bug fixes.
+
+
+=========================================
+v 5.7.0 (2024-01)
+
+Changes made to installation methods.
+
+
+=========================================
+v 5.6.1 (2023-12)
+
+Maintenance release: Adds Python 3.12, drop 3.7. Python 3.8 - 3.12 are now supported.
+
+=========================================
+v 5.6 (2023-09)
+
+New feature: If a font contains alternate glyphs (e.g., "A", "A.ss01", A.ss02" for the letter "A"), randomly select between them. New parameter random_alt (default True) in the config file controls it, and can be accessed through the params syntax.
+
+Add __version__ variable, which can be read to query the Hershey Advanced software version.
+
+Glyph tables now automatically scale to width of the SVG document.
+
+Last version to support Python 3.7.
+
+=========================================
+v 5.5 (2023-05)
+
+Rendered text objects now more closely match the original "Z" (stacking) position of their source text elements.
+
+=========================================
+v 5.4 (2022-11)
+
+Failure to load or parse an SVG file raises a RuntimeError, rather than sys.exit().
+
+=========================================
+v 5.3 (2022-11)
+
+Simplified installation and upgrade instructions.
+
+Scriptalizer errors will now raise a RuntimeError, if script_quiet not set to True (the default).
+
+Add support for Python 3.11. Python 3.7 - 3.11 are now supported.
+
+=========================================
+v 5.1 (2022-07)
+
+Added new leading_var text defect, varying interline spacing. Reduced maximum indent possible on first line of a text block.
+
+=========================================
+v 5.0 (2022-06)
+
+Version 5.0 revises the text layout engine to better ensure that text within flowed text blocks stays within the horizontal limits of those text blocks. For example, text indent defects are always positive, into the text block, rather than allowing text to move out of the text block. Rebalanced the magnitude and behavior of each of the four defects as part of this change.
+
+Drop support for Python 3.6. Python 3.7 - 3.10 are now supported.
+
+=========================================
+v 4.4.0 (2021-11-08)
+
+First release of Hershey Advanced to include a full and documented Python API in addition to the command line interface.
+
+When no rand_seed is given, use the system method for generating a random seed, typically based on system time. Previous versions used a factor based on system time, rather than the default system method.
+
+Changed layout of graphical font table output; no change to API.
+
+=========================================
+v 4.3.0 (2021-10-12)
+
+Breaking change: The rand_seed option now takes an integer, not floating point, input.
+
+Additionally:
+
+Minor updates for compatibility with AxiDraw software version 3.0.
+New htacli --version command
+Added upgrade instructions to the installation instructions.
+
+=========================================
+v 4.2.0 (2021-08-18)
+
+General bugfix release with a large number of improvements to general text handling, including improved support for SVG 2 style flowed text.
+
+Python versions 3.6 - 3.10 are now supported, adding 3.10 and dropping 3.5.
+
+=========================================
+v 4.1.0 (2020-10-20)
+
+Significant, breaking changes to option names and syntax, for clarity, consistency, and compatibility, and planned future changes. If you are updating from an existing installation, we recommend that you review the description of each option in this documentation for the new option names, syntax, and behavior.
+
+Summary of changes:
+
+Changed command line argument parser format
+Streamlined font selection process
+Changed names of most input parameters
+Added short names for input parameters
+Boolean input parameters have been changed to input flags
+Documentation rewritten and greatly expanded
+
+
+~~~ 
+
+Copyright 2024 Windell H. Oskay, Evil Mad Science LLC. All Rights Reserved.

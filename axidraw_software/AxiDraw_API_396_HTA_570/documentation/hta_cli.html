@@ -1,0 +1,1868 @@
+
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta content="IE=edge,chrome=1" http-equiv="X-UA-Compatible">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <title>Hershey Advanced CLI Reference</title>
+
+    <style media="screen">
+      .highlight table td { padding: 5px; }
+.highlight table pre { margin: 0; }
+.highlight .gh {
+  color: #999999;
+}
+.highlight .sr {
+  color: #f6aa11;
+}
+.highlight .go {
+  color: #888888;
+}
+.highlight .gp {
+  color: #555555;
+}
+.highlight .gs {
+}
+.highlight .gu {
+  color: #aaaaaa;
+}
+.highlight .nb {
+  color: #f6aa11;
+}
+.highlight .cm {
+  color: #75715e;
+}
+.highlight .cp {
+  color: #75715e;
+}
+.highlight .c1 {
+  color: #75715e;
+}
+.highlight .cs {
+  color: #75715e;
+}
+.highlight .c, .highlight .ch, .highlight .cd, .highlight .cpf {
+  color: #75715e;
+}
+.highlight .err {
+  color: #960050;
+}
+.highlight .gr {
+  color: #960050;
+}
+.highlight .gt {
+  color: #960050;
+}
+.highlight .gd {
+  color: #49483e;
+}
+.highlight .gi {
+  color: #49483e;
+}
+.highlight .ge {
+  color: #49483e;
+}
+.highlight .kc {
+  color: #66d9ef;
+}
+.highlight .kd {
+  color: #66d9ef;
+}
+.highlight .kr {
+  color: #66d9ef;
+}
+.highlight .no {
+  color: #66d9ef;
+}
+.highlight .kt {
+  color: #66d9ef;
+}
+.highlight .mf {
+  color: #ae81ff;
+}
+.highlight .mh {
+  color: #ae81ff;
+}
+.highlight .il {
+  color: #ae81ff;
+}
+.highlight .mi {
+  color: #ae81ff;
+}
+.highlight .mo {
+  color: #ae81ff;
+}
+.highlight .m, .highlight .mb, .highlight .mx {
+  color: #ae81ff;
+}
+.highlight .sc {
+  color: #ae81ff;
+}
+.highlight .se {
+  color: #ae81ff;
+}
+.highlight .ss {
+  color: #ae81ff;
+}
+.highlight .sd {
+  color: #e6db74;
+}
+.highlight .s2 {
+  color: #e6db74;
+}
+.highlight .sb {
+  color: #e6db74;
+}
+.highlight .sh {
+  color: #e6db74;
+}
+.highlight .si {
+  color: #e6db74;
+}
+.highlight .sx {
+  color: #e6db74;
+}
+.highlight .s1 {
+  color: #e6db74;
+}
+.highlight .s, .highlight .sa, .highlight .dl {
+  color: #e6db74;
+}
+.highlight .na {
+  color: #a6e22e;
+}
+.highlight .nc {
+  color: #a6e22e;
+}
+.highlight .nd {
+  color: #a6e22e;
+}
+.highlight .ne {
+  color: #a6e22e;
+}
+.highlight .nf, .highlight .fm {
+  color: #a6e22e;
+}
+.highlight .vc {
+  color: #ffffff;
+}
+.highlight .nn {
+  color: #ffffff;
+}
+.highlight .ni {
+  color: #ffffff;
+}
+.highlight .bp {
+  color: #ffffff;
+}
+.highlight .vg {
+  color: #ffffff;
+}
+.highlight .vi {
+  color: #ffffff;
+}
+.highlight .nv, .highlight .vm {
+  color: #ffffff;
+}
+.highlight .w {
+  color: #ffffff;
+}
+.highlight {
+  color: #ffffff;
+}
+.highlight .n, .highlight .py, .highlight .nx {
+  color: #ffffff;
+}
+.highlight .nl {
+  color: #f92672;
+}
+.highlight .ow {
+  color: #f92672;
+}
+.highlight .nt {
+  color: #f92672;
+}
+.highlight .k, .highlight .kv {
+  color: #f92672;
+}
+.highlight .kn {
+  color: #f92672;
+}
+.highlight .kp {
+  color: #f92672;
+}
+.highlight .o {
+  color: #f92672;
+}
+    </style>
+    <style media="print">
+      * {
+        -webkit-transition:none!important;
+        transition:none!important;
+      }
+      .highlight table td { padding: 5px; }
+.highlight table pre { margin: 0; }
+.highlight, .highlight .w {
+  color: #586e75;
+}
+.highlight .err {
+  color: #002b36;
+  background-color: #dc322f;
+}
+.highlight .c, .highlight .ch, .highlight .cd, .highlight .cm, .highlight .cpf, .highlight .c1, .highlight .cs {
+  color: #657b83;
+}
+.highlight .cp {
+  color: #b58900;
+}
+.highlight .nt {
+  color: #b58900;
+}
+.highlight .o, .highlight .ow {
+  color: #93a1a1;
+}
+.highlight .p, .highlight .pi {
+  color: #93a1a1;
+}
+.highlight .gi {
+  color: #859900;
+}
+.highlight .gd {
+  color: #dc322f;
+}
+.highlight .gh {
+  color: #268bd2;
+  background-color: #002b36;
+  font-weight: bold;
+}
+.highlight .k, .highlight .kn, .highlight .kp, .highlight .kr, .highlight .kv {
+  color: #6c71c4;
+}
+.highlight .kc {
+  color: #cb4b16;
+}
+.highlight .kt {
+  color: #cb4b16;
+}
+.highlight .kd {
+  color: #cb4b16;
+}
+.highlight .s, .highlight .sb, .highlight .sc, .highlight .dl, .highlight .sd, .highlight .s2, .highlight .sh, .highlight .sx, .highlight .s1 {
+  color: #859900;
+}
+.highlight .sa {
+  color: #6c71c4;
+}
+.highlight .sr {
+  color: #2aa198;
+}
+.highlight .si {
+  color: #d33682;
+}
+.highlight .se {
+  color: #d33682;
+}
+.highlight .nn {
+  color: #b58900;
+}
+.highlight .nc {
+  color: #b58900;
+}
+.highlight .no {
+  color: #b58900;
+}
+.highlight .na {
+  color: #268bd2;
+}
+.highlight .m, .highlight .mb, .highlight .mf, .highlight .mh, .highlight .mi, .highlight .il, .highlight .mo, .highlight .mx {
+  color: #859900;
+}
+.highlight .ss {
+  color: #859900;
+}
+    </style>
+    <link href="stylesheets/screen-cc0422e8.css" rel="stylesheet" media="screen" />
+    <link href="stylesheets/print-953e3353.css" rel="stylesheet" media="print" />
+      <script src="javascripts/all-894b661d.js"></script>
+
+    <link href="images/favicon-35298beb.ico" rel="icon" type="image/ico" />
+  </head>
+
+  <body class="index" data-languages="[]">
+    <a href="#" id="nav-button">
+      <span>
+        NAV
+        <img src="images/navbar-cad8cdcb.png" alt="" />
+      </span>
+    </a>
+    <div class="toc-wrapper">
+      <a href="#" id="logobutton">
+      <img src="images/logo-718fdd63.png" class="logo" alt="" />
+      </a>
+        <div class="search">
+          <input type="text" class="search" id="input-search" placeholder="Search">
+        </div>
+        <ul class="search-results"></ul>
+      <ul id="toc" class="toc-list-h1">
+          <li>
+            <a href="#introduction" class="toc-h1 toc-link" data-title="Introduction">Introduction</a>
+              <ul class="toc-list-h2">
+                  <li>
+                    <a href="#about-hershey-advanced" class="toc-h2 toc-link" data-title="About Hershey Advanced">About Hershey Advanced</a>
+                    
+                    
+                  </li>
+                  <li>
+                    <a href="#a-utility-for-use-with-axidraw" class="toc-h2 toc-link" data-title="A Utility for use with AxiDraw">A Utility for use with AxiDraw</a>
+                    
+                    
+                  </li>
+                  <li>
+                    <a href="#technical-support" class="toc-h2 toc-link" data-title="Technical support">Technical support</a>
+                    
+                    
+                  </li>
+              </ul>
+          </li>
+          <li>
+            <a href="#installation" class="toc-h1 toc-link" data-title="Installation">Installation</a>
+              <ul class="toc-list-h2">
+                  <li>
+                    <a href="#included-software" class="toc-h2 toc-link" data-title="Included software">Included software</a>
+                    
+                    
+                  </li>
+              </ul>
+          </li>
+          <li>
+            <a href="#quick-start" class="toc-h1 toc-link" data-title="Quick start">Quick start</a>
+          </li>
+          <li>
+            <a href="#special-commands" class="toc-h1 toc-link" data-title="Special commands">Special commands</a>
+          </li>
+          <li>
+            <a href="#setting-options" class="toc-h1 toc-link" data-title="Setting options">Setting options</a>
+              <ul class="toc-list-h2">
+                  <li>
+                    <a href="#cli-syntax" class="toc-h2 toc-link" data-title="CLI Syntax">CLI Syntax</a>
+                    
+                    
+                  </li>
+                  <li>
+                    <a href="#defaults-and-precedence" class="toc-h2 toc-link" data-title="Defaults and Precedence">Defaults and Precedence</a>
+                    
+                    
+                  </li>
+              </ul>
+          </li>
+          <li>
+            <a href="#options" class="toc-h1 toc-link" data-title="Options">Options</a>
+              <ul class="toc-list-h2">
+                  <li>
+                    <a href="#config" class="toc-h2 toc-link" data-title="config">config</a>
+                    
+                    
+                  </li>
+                  <li>
+                    <a href="#output_file" class="toc-h2 toc-link" data-title="output_file">output_file</a>
+                    
+                    
+                  </li>
+                  <li>
+                    <a href="#mode" class="toc-h2 toc-link" data-title="mode">mode</a>
+                    
+                      <ul class="toc-list-h3">
+                          <li>
+                            <a href="#render" class="toc-h3 toc-link" data-title="render">render</a>
+                          </li>
+                          <li>
+                            <a href="#glyph_table" class="toc-h3 toc-link" data-title="glyph_table">glyph_table</a>
+                          </li>
+                          <li>
+                            <a href="#font_table" class="toc-h3 toc-link" data-title="font_table">font_table</a>
+                          </li>
+                      </ul>
+                    
+                  </li>
+                  <li>
+                    <a href="#font_face" class="toc-h2 toc-link" data-title="font_face">font_face</a>
+                    
+                    
+                  </li>
+                  <li>
+                    <a href="#letter_spacing" class="toc-h2 toc-link" data-title="letter_spacing">letter_spacing</a>
+                    
+                    
+                  </li>
+                  <li>
+                    <a href="#word_spacing" class="toc-h2 toc-link" data-title="word_spacing">word_spacing</a>
+                    
+                    
+                  </li>
+                  <li>
+                    <a href="#enable_defects" class="toc-h2 toc-link" data-title="enable_defects">enable_defects</a>
+                    
+                    
+                  </li>
+                  <li>
+                    <a href="#leading_var" class="toc-h2 toc-link" data-title="leading_var">leading_var</a>
+                    
+                    
+                  </li>
+                  <li>
+                    <a href="#baseline_var" class="toc-h2 toc-link" data-title="baseline_var">baseline_var</a>
+                    
+                    
+                  </li>
+                  <li>
+                    <a href="#indent_var" class="toc-h2 toc-link" data-title="indent_var">indent_var</a>
+                    
+                    
+                  </li>
+                  <li>
+                    <a href="#kern_var" class="toc-h2 toc-link" data-title="kern_var">kern_var</a>
+                    
+                    
+                  </li>
+                  <li>
+                    <a href="#size_var" class="toc-h2 toc-link" data-title="size_var">size_var</a>
+                    
+                    
+                  </li>
+                  <li>
+                    <a href="#rand_seed" class="toc-h2 toc-link" data-title="rand_seed">rand_seed</a>
+                    
+                    
+                  </li>
+                  <li>
+                    <a href="#preserve_text" class="toc-h2 toc-link" data-title="preserve_text">preserve_text</a>
+                    
+                    
+                  </li>
+                  <li>
+                    <a href="#sample_text" class="toc-h2 toc-link" data-title="sample_text">sample_text</a>
+                    
+                    
+                  </li>
+              </ul>
+          </li>
+          <li>
+            <a href="#about-font-substitution" class="toc-h1 toc-link" data-title="About font substitution">About font substitution</a>
+              <ul class="toc-list-h2">
+                  <li>
+                    <a href="#about-svg-fonts" class="toc-h2 toc-link" data-title="About SVG fonts">About SVG fonts</a>
+                    
+                    
+                  </li>
+                  <li>
+                    <a href="#using-included-fonts" class="toc-h2 toc-link" data-title="Using included fonts">Using included fonts</a>
+                    
+                    
+                  </li>
+                  <li>
+                    <a href="#using-external-fonts" class="toc-h2 toc-link" data-title="Using external fonts">Using external fonts</a>
+                    
+                    
+                  </li>
+                  <li>
+                    <a href="#automatic-name-mapping" class="toc-h2 toc-link" data-title="Automatic name mapping">Automatic name mapping</a>
+                    
+                    
+                  </li>
+                  <li>
+                    <a href="#order-of-preference" class="toc-h2 toc-link" data-title="Order of preference">Order of preference</a>
+                    
+                    
+                  </li>
+                  <li>
+                    <a href="#tips" class="toc-h2 toc-link" data-title="Tips">Tips</a>
+                    
+                    
+                  </li>
+                  <li>
+                    <a href="#limitations" class="toc-h2 toc-link" data-title="Limitations">Limitations</a>
+                    
+                    
+                  </li>
+              </ul>
+          </li>
+          <li>
+            <a href="#scriptalizer-font-support" class="toc-h1 toc-link" data-title="Scriptalizer font support">Scriptalizer font support</a>
+          </li>
+          <li>
+            <a href="#included-fonts" class="toc-h1 toc-link" data-title="Included fonts">Included fonts</a>
+              <ul class="toc-list-h2">
+                  <li>
+                    <a href="#handwriting-like-fonts" class="toc-h2 toc-link" data-title="Handwriting-like fonts">Handwriting-like fonts</a>
+                    
+                    
+                  </li>
+                  <li>
+                    <a href="#additional-fonts" class="toc-h2 toc-link" data-title="Additional fonts">Additional fonts</a>
+                    
+                    
+                  </li>
+              </ul>
+          </li>
+          <li>
+            <a href="#api-changelog" class="toc-h1 toc-link" data-title="API Changelog">API Changelog</a>
+          </li>
+          <li>
+            <a href="#copyright" class="toc-h1 toc-link" data-title="Copyright">Copyright</a>
+          </li>
+      </ul>
+        <ul class="toc-footer">
+            <li><a href='https://axidraw.com/docs'>AxiDraw Documentation Home</a></li>
+            <li><a href='https://shop.evilmadscientist.com/'>Evil Mad Scientist Home</a></li>
+            <li><a href='https://shop.evilmadscientist.com/contact'>Contact us</a></li>
+        </ul>
+    </div>
+    <div class="page-wrapper">
+      <div class="dark-box"></div>
+      <div class="content">
+        <h1 id='introduction'>Introduction</h1>
+<p>The Hershey Text Advanced Command Line Interface <strong>HTACLI</strong> is a commercial
+application programming interface (API) for using the Hershey Advanced software from
+either the command line interface (CLI) or within shell
+scripts and other environments that make use of shell commands. </p>
+
+<p>While <strong>HTACLI</strong> is designed as a &quot;stand alone&quot; utility, it is written in Python.
+If you would like to control access this software from <em>within</em> your own Python script,
+please see the separate API documentation for the Hershey Advanced Python API.</p>
+<h2 id='about-hershey-advanced'>About Hershey Advanced</h2>
+<p>For a detailed introduction Hershey Advanced, stroke fonts, and the general
+behavior of the available text options, please refer to the PDF Hershey Advanced and
+AxiDraw Merge User Guide.</p>
+
+<p>Briefly, the function of this software is to process SVG documents and perform
+<a href="#about-font-substitution">stroke font substitution</a>.
+It takes your document that contains text elements
+and replaces those text elements with rendered stroke-based text,
+using specially designed fonts. Hershey Advanced can also add certain
+intentional defects to the text, to help break the &quot;robotic precision&quot; of
+computer-generated text and thus to help make text look more handwritten.</p>
+<h2 id='a-utility-for-use-with-axidraw'>A Utility for use with AxiDraw</h2>
+<p>Hershey Advanced and its command line interface HTACLI are commercial software
+programs written by Evil Mad Scientist to assist AxiDraw owners building
+automated workflows for operating AxiDraw hardware.
+These programs are frequently used to render documents prior to
+plotting on an AxiDraw using the <a href="https://axidraw.com/doc/cli_api/">AxiDraw CLI</a> or
+<a href="https://axidraw.com/doc/py_api/">AxiDraw Python module</a>.</p>
+
+<p>The <a href="https://axidraw.com">AxiDraw</a> writing and drawing machine is a modern
+pen plotter designed and manufactured by
+<a href="https://shop.evilmadscientist.com">Evil Mad Scientist Laboratories</a>
+in Sunnyvale, California.</p>
+
+<p>The central documentation site for AxiDraw is at the 
+<a href="http://axidraw.com/docs">Evil Mad Scientist wiki</a>; many additional development
+resources are listed there.</p>
+<h2 id='technical-support'>Technical support</h2>
+<p>AxiDraw owners have access to technical support through our
+<a href="https://shop.evilmadscientist.com/contact">contact form</a> and 
+<a href="https://discord.gg/axhTzmr">discord chat</a>.</p>
+<h1 id='installation'>Installation</h1>
+<p><strong>0</strong> (Prerequisite): If you do not have Python 3.8 or newer on your computer, download and install fresh copy from <a href="https://www.python.org/downloads/">python.org</a>.</p>
+
+<p><strong>1</strong>: Request a current download link of the HTA API directly from
+<a href="https://shop.evilmadscientist.com/contact">Evil Mad Scientist support</a>.</p>
+
+<p><strong>2</strong>: Download the software, a zip archive typically with a name like AxiDraw_API_xxx_HTA_xxx.zip</p>
+
+<p><strong>3</strong>: Using a terminal or command prompt, move into the folder with the zip archive, and
+use the following method to install or upgrade the software:
+`<code>python -m pip install AxiDraw_API_xxx_HTA_xxx.zip --upgrade --upgrade-strategy eager</code>,
+(substituting the name of the actual zip archive).</p>
+
+<p>For additional information about installation, including notes about using a venv and uninstalling,
+refer to Installation.txt inside the zip archive.
+The zip archive also includes full documentation and an example SVG file to test on.</p>
+<h2 id='included-software'>Included software</h2>
+<p>This API install includes the following software items:</p>
+
+<p><strong>1</strong>: This software, the Hershey Advanced CLI (HTACLI)</p>
+
+<p><strong>2</strong>: The Hershey Advanced Python module (hta)</p>
+
+<p><strong>3</strong>: The <a href="https://axidraw.com/doc/cli_api/">AxiDraw CLI</a></p>
+
+<p><strong>4</strong>: The <a href="https://axidraw.com/doc/py_api/">AxiDraw Python module</a></p>
+<h1 id='quick-start'>Quick start</h1>
+<blockquote>
+<div class="codetitle">Quick start</div>
+
+<p>Typical usage: Render the text in a file, replacing that text with stroke-based paths:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli FILE_NAME [OPTIONS]
+</code></pre></div>
+<blockquote>
+<p>Example 1: 
+Render text in a file named input.svg, with output file output.svg</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg --output_file output.svg
+</code></pre></div>
+<blockquote>
+<p>Example 2: 
+Render text in a file named input.svg, with output file output.svg, and using font EMSBird:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -o output.svg -F EMSBird
+</code></pre></div>
+<blockquote>
+<p>Example 3: 
+Render text in a file named input.svg, and plot the output on the AxiDraw using AxiCLI.
+See the AxiCLI documentation for more information about its functions.
+This example is valid on operating systmes that support the &quot;pipe&quot; (|) operator.</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg | axicli
+</code></pre></div>
+<blockquote>
+<p>Alternate syntax, explicitly calling python:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>python -m htacli FILE_NAME [OPTIONS]
+</code></pre></div>
+<p>The code examples here show the basic syntax for rendering the text in an SVG file,
+replacing that text with stroke-based paths.</p>
+
+<p>In addition to this basic function, the API includes the ability to set a wide range
+of configuration options, as well as a smaller number of utility functions.</p>
+
+<p>A file input is required syntax for most operations. Certain &quot;special commands&quot; described in the next
+section do allow the file input to be omitted. An example file containing plain text, &quot;HTA_trivial.svg&quot;,
+is provided in the test/assets/ directory of the API download.</p>
+
+<p>The resulting SVG may be saved to a new file by specifying a file name with the <code>--output_file</code> option.</p>
+
+<p>If no output file is specified, the rendered SVG is returned via the standard output (<code>stdout</code>),
+and may be redirected to a file or piped to another process such as the 
+<a href="https://axidraw.com/doc/cli_api/">AxiDraw CLI</a> <code>axicli</code>.</p>
+<h1 id='special-commands'>Special commands</h1>
+<p>The following special commands have independent syntax and do not require
+an input file name to be specified:</p>
+
+<ul>
+<li><p><code>htacli --help</code><p />
+<em>Show quick help, listing basic syntax and options</em></p></li>
+<li><p><code>htacli --version</code> or <code>htacli version</code><p />
+<em>Display software version of Hershey Advanced software and its CLI wrapper</em></p></li>
+</ul>
+<h1 id='setting-options'>Setting options</h1><h2 id='cli-syntax'>CLI Syntax</h2>
+<blockquote>
+<div class="codetitle">CLI Syntax</div>
+
+<p>One or more options may be specified with the following syntax:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli FILE_NAME --option_name VALUE
+</code></pre></div>
+<blockquote>
+<p>Example 1:
+Render text in the file input.svg, using stroke based text in font
+&quot;EMSCasualHand&quot;, and saving the result to a file called &quot;output.svg&quot;:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg --font_face EMSCasualHand --output_file output.svg
+</code></pre></div>
+<blockquote>
+<p>Example 2:
+Render text in the file input.svg, using stroke based text in
+font &quot;EMSBird&quot;, preserving the original text, enabling defects, 
+and saving the result to a file called &quot;output.svg&quot;. Some options,
+such as enable_defects and preserve_text, do not take a value.</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg --font_face EMSBird --enable_defects --preserve_text --output_file output.svg
+</code></pre></div>
+<blockquote>
+<p>Example 3:
+Shell commands also have short forms that can be expressed separately or
+combined, like these two equivalents to Example 2:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -F EMSBird -D -p -o output.svg
+htacli input.svg -F EMSBird -Dpo output.svg
+</code></pre></div>
+<p>Most options can be set using CLI arguments.</p>
+
+<p>For arguments that do take a value, specify only one value for each argument.</p>
+
+<p>Each option also has a &quot;short&quot; single-character version. You can also combine
+together multiple short (single-character) options together, so long
+as only the last option has a value.</p>
+<h2 id='defaults-and-precedence'>Defaults and Precedence</h2>
+<p>The various options and their values are detailed in the sections below.
+For options that you do not directly specify, the default value will be used.</p>
+
+<p>The default value of most options are set from within the hershey_conf.py
+configuration file within the files installed by the API.
+These include the default font, default defects option, and so forth.
+The configuration file also includes additional
+parameters and defaults that are <em>only</em> set in the configuration file
+and do not have any equivalent that is accessible through command line arguments.</p>
+
+<p>An example configuration file can be in the API download at:<br>
+<code>examples_config/hershey_conf_copy.py</code></p>
+
+<p>You can make copies of this file and use them,
+along with the <a href="#config"><code>config</code></a> option, to specify a particular configuration
+file to use when rendering text. Options that are not set in a custom configuration
+file will be read instead from the default configuration file.</p>
+
+<p>The order of preference for options and parameters is as follows:</p>
+
+<ol>
+<li><p>Options and values specified on the command line argument
+overrule those in configuration files.</p></li>
+<li><p>Options and values given in a specified configuration file overrule those
+in the default hershey_conf.py configuration file.</p></li>
+</ol>
+
+<p>Note that each time you call <code>htacli</code>, you are creating an independent
+rendering session. Settings are <em>not</em> preserved between invocations of it. 
+For example, if you render a document with a certain font selection
+specified on the command line, subsequent rendering will
+use the default font selection unless you specify otherwise. </p>
+
+<p>As an aside, if you do also use Hershey Advanced within Inkscape, please note
+that option values and settings that you select from within the Inkscape
+GUI are not consulted and <em>do not</em> affect rendering when outside Inkscape.</p>
+<h1 id='options'>Options</h1>
+<p>The following is a list of optional arguments that can be applied. Each of these
+arguments will be described individually, after the list.</p>
+
+<table><thead>
+<tr>
+<th>Option</th>
+<th>Description</th>
+</tr>
+</thead><tbody>
+<tr>
+<td><code>--config</code>, <code>-f</code></td>
+<td>Specify configuration file to use.</td>
+</tr>
+<tr>
+<td><code>--output_file</code>, <code>-o</code></td>
+<td>Specify an output file name.</td>
+</tr>
+<tr>
+<td><code>--mode</code>, <code>-m</code></td>
+<td>Specify general mode of operation.</td>
+</tr>
+<tr>
+<td><code>--font_face</code>, <code>-F</code></td>
+<td>Name or path of default font.</td>
+</tr>
+<tr>
+<td><code>--letter_spacing</code>, <code>-L</code></td>
+<td>Override spacing between letters.</td>
+</tr>
+<tr>
+<td><code>--word_spacing</code>, <code>-W</code></td>
+<td>Override spacing between words.</td>
+</tr>
+<tr>
+<td><code>--enable_defects</code>, <code>-D</code></td>
+<td>Option: Enable handwriting-like defects.</td>
+</tr>
+<tr>
+<td><code>--leading_var</code>, <code>-l</code></td>
+<td>Variation in text interline spacing.</td>
+</tr>
+<tr>
+<td><code>--baseline_var</code>, <code>-B</code></td>
+<td>Variation in text baseline.</td>
+</tr>
+<tr>
+<td><code>--indent_var</code>, <code>-I</code></td>
+<td>Variation in text indentation.</td>
+</tr>
+<tr>
+<td><code>--kern_var</code>, <code>-K</code></td>
+<td>Variation in text kerning.</td>
+</tr>
+<tr>
+<td><code>--size_var</code>, <code>-S</code></td>
+<td>Variation in text size.</td>
+</tr>
+<tr>
+<td><code>--rand_seed</code>, <code>-r</code></td>
+<td>Optional random seed.</td>
+</tr>
+<tr>
+<td><code>--preserve_text</code>, <code>-p</code></td>
+<td>Option: Preserve editable text in SVG output.</td>
+</tr>
+<tr>
+<td><code>--sample_text</code>, <code>-t</code></td>
+<td>Sample text for generating a font table.</td>
+</tr>
+</tbody></table>
+<h2 id='config'>config</h2>
+<blockquote>
+<div class="codetitle">config</div>
+
+<p>Example 1: 
+Render a file, using custom settings in a file called &quot;local_config.py&quot;</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg --config local_config.py -o output.svg
+</code></pre></div>
+<blockquote>
+<p>Example 2: 
+Render the same file, using a path to a config file in another directory.
+(Example on Mac; paths look different on other computers.)</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -f ~/axidraw/hershey_messy.py -o output.svg
+</code></pre></div>
+<p><em>Hershey Advanced configuration file</em></p>
+
+<p><strong>Syntax: [<code>-f</code>, <code>--config</code>] file_name</strong></p>
+
+<p>Select a custom configuration file to use. The <code>file_name</code> given in the syntax
+above may be a file name in the same directory, or a path to the configuration
+file.</p>
+
+<p>An example configuration file can be in the API download at:
+    <code>examples_config/hershey_conf_copy.py</code></p>
+
+<p>You can duplicate, move, rename, and edit this file as needed, though you should keep the
+&quot;.py&quot; file extension. You may wish
+to use different configuration files to have quick settings ready with (for example)
+different fonts or neat versus messy writing styles with different
+settings for the defects. You can also use a custom config file to generate font
+samples or a glyph table.</p>
+
+<p><strong>Default:</strong> Use defaults from the hershey_conf.py file installed
+with the software, rather than from a custom configuration file.</p>
+<h2 id='output_file'>output_file</h2>
+<blockquote>
+<div class="codetitle">output_file</div>
+
+<p>Example 1: 
+Render text from a file named input.svg, and save the result as output.svg:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg --output_file output.svg
+</code></pre></div>
+<blockquote>
+<p>Example 2: 
+Generate a glyph table for font EMSPancakes and save it as &quot;EMSPancakes.svg&quot;
+in an existing folder called fontsamples. 
+(Example on Mac; paths look different on other computers.)</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -o fontsamples/EMSPancakes.svg -F EMSPancakes -m glyph_table
+</code></pre></div>
+<p><em>Specify output SVG file name</em></p>
+
+<p><strong>Syntax: [<code>-o</code>, <code>--output_file</code>] file_name</strong></p>
+
+<p>In many use cases, it is helpful to specify an output file in which to store the
+processed SVG.</p>
+
+<p>Allowed values of the <code>output_file</code> parameter are strings, which specify the output
+file name, or a relative or absolute path ending in a file name.</p>
+
+<p>If no output file is specified, the rendered SVG is returned via the standard output
+(<code>stdout</code>), and may be redirected to a file or piped to another process such as the 
+<a href="https://axidraw.com/doc/cli_api/">AxiDraw CLI</a> <code>axicli</code>.</p>
+
+<p><strong>Default:</strong> None</p>
+<h2 id='mode'>mode</h2>
+<blockquote>
+<div class="codetitle">mode</div>
+
+<p>Example 1: 
+Render text in a file named input.svg, with output file output.svg,
+using the default mode, render:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -o output.svg --mode render
+</code></pre></div>
+<blockquote>
+<p>Example 2: 
+Generate a glyph table for font EMSPancakes and save it as &quot;EMSPancakes_glyphs.svg&quot;
+in an existing folder called fontsamples. 
+(Example on Mac; paths look different on other computers.)</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -o fontsamples/EMSPancakes_glyphs.svg -F EMSPancakes -mode glyph_table
+</code></pre></div>
+<blockquote>
+<p>Example 3: 
+Generate a font table listing available fonts and save the result as &quot;font_table.svg&quot;:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg --output_file font_table.svg -mode font_table
+</code></pre></div>
+<p><em>General mode of operation</em></p>
+
+<p><strong>Syntax: [<code>--mode</code>, <code>-m</code>] value</strong></p>
+
+<p>Specify the general mode of operation, for example to render text in the document
+or generate a glyph table. </p>
+
+<p>The following is a list of allowed values of the mode option.
+Each modes is described in detail, after the list.</p>
+
+<table><thead>
+<tr>
+<th>Value</th>
+<th>Description</th>
+</tr>
+</thead><tbody>
+<tr>
+<td><code>render</code></td>
+<td>Render text in the file. <strong>[DEFAULT]</strong></td>
+</tr>
+<tr>
+<td><code>glyph_table</code></td>
+<td>Generate a graphical table of characters in the selected font</td>
+</tr>
+<tr>
+<td><code>font_table</code></td>
+<td>Generate a graphical table of available fonts</td>
+</tr>
+</tbody></table>
+
+<p><strong>Default:</strong> &quot;render&quot;, given by <code>mode</code> in hershey_conf.py or your 
+specified <a href="#config"><code>config</code></a> file.</p>
+<h3 id='render'>render</h3>
+<blockquote>
+<div class="codetitle">mode: render</div>
+
+<p>Example 1: 
+Render text in a file named input.svg, with output file output.svg,
+using the default mode, render:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -o output.svg --mode render
+</code></pre></div>
+<blockquote>
+<p>Example 2: 
+As render is the default mode of operation, it does not need to be set explicitly
+(unless a different default is set in your configuration file).
+Accordingly, this line normally produces the same result:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -o output.svg
+</code></pre></div>
+<p><em>Render text</em></p>
+
+<p><strong>Syntax: [<code>--mode render</code>, <code>-m render</code>]</strong></p>
+
+<p>The <code>render</code> mode renders the text in a file, replacing that text with stroke-based paths.</p>
+
+<p>This the default mode of operation, and does not need to be explicitly specified unless
+your configuration file has been modified to have a different value for <code>mode</code>.</p>
+
+<p>An input file, to be rendered, is always required.</p>
+<h3 id='glyph_table'>glyph_table</h3>
+<blockquote>
+<div class="codetitle">mode: glyph_table</div>
+
+<p>Example 1: 
+Generate a glyph table for font EMSPancakes and save it as &quot;EMSPancakes.svg&quot;
+in an existing folder called fontsamples. 
+(Example on Mac; paths look different on other computers.)</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -o fontsamples/EMSPancakes.svg -F EMSPancakes -mode glyph_table
+</code></pre></div>
+<blockquote>
+<p>Example 2: 
+The same, using short codes:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -o fontsamples/EMSPancakes.svg -F EMSPancakes -m glyph_table
+</code></pre></div>
+<p><em>Generate glyph table</em></p>
+
+<p><strong>Syntax: [<code>--mode glyph_table</code>, <code>-m glyph_table</code>]</strong></p>
+
+<p>The <code>glyph_table</code> mode is a utility function that generates a table of all
+characters in an SVG font. It is equivalent to using the &quot;Generate glyph table&quot; option
+from the Utilities tab of Hershey Advanced in the Inkscape GUI.</p>
+
+<p>An input file is required. You may want to use an &quot;empty&quot; SVG file, containing no objects, as
+the input when using this mode.</p>
+<h3 id='font_table'>font_table</h3>
+<blockquote>
+<div class="codetitle">mode: font_table</div>
+
+<p>Example 1: 
+Generate a font table listing available fonts and save the result as &quot;font_table.svg&quot;:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg --output_file font_table.svg -mode font_table
+</code></pre></div>
+<blockquote>
+<p>Example 2: 
+The same, using short codes:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -o font_table.svg -m font_table
+</code></pre></div>
+<blockquote>
+<p>Example 3: 
+Generate a font table, including all fonts in the same folder as a custom font called
+Fancy Text.svg. This path is placed in quotation marks, since it contains a space.
+Save the resulting file as output.svg:
+(Example on Mac; paths look different on other computers.)</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -o font_table.svg -m font_table -F "~/Documents/AxiDraw/Fonts/Fancy Text.svg"
+
+</code></pre></div>
+<blockquote>
+<p>Example 4: 
+Generate a font table, specifying the sample text to use:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -o out.svg -m font_table -t "Font sample text"
+</code></pre></div>
+<p><em>Generate font table</em></p>
+
+<p><strong>Syntax: [<code>--mode font_table</code>, <code>-m font_table</code>]</strong></p>
+
+<p>The <code>font_table</code> mode is a utility function that generates a graphical table of all
+available SVG fonts.  It is equivalent to using the &quot;Generate font table&quot; option
+from the Utilities tab of Hershey Advanced in the Inkscape GUI.</p>
+
+<p>The <a href="#included-fonts">included font</a> are always available. If you specify a path to a
+font file with <a href="#font_face"><code>font_face</code></a> on the command line or in the active configuration
+file, then all SVG font files located in the same folder (directory) as that font are
+also available to Hershey Advanced for
+<a href="#automatic-name-mapping">automatic font name mapping</a> and will be listed in the table.</p>
+
+<p>The font table lists the &quot;short name&quot; of each font along with a graphical sample of text in
+that font. The text used for the sample text is given by the <a href="#sample_text"><code>sample_text</code></a>
+option.</p>
+
+<p>An input file is required. You may want to use an &quot;empty&quot; SVG file, containing no objects, as
+the input when using this mode.</p>
+<h2 id='font_face'>font_face</h2>
+<blockquote>
+<div class="codetitle">font_face</div>
+
+<p>Example 1: 
+Render text from a file named input.svg in the font EMS Bird (using the &quot;short name&quot;
+EMSBird), and save the resulting file as output.svg:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg --font_face EMSBird -o output.svg
+</code></pre></div>
+<blockquote>
+<p>Example 2: 
+Generate a glyph table for font EMS Pancakes (using the &quot;short name&quot; EMSPancakes) and
+save it as &quot;pancakes_sample.svg&quot; in an existing folder called fontsamples. 
+(Example on Mac; paths look different on other computers.)</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -o fontsamples/pancakes_sample.svg -F EMSPancakes -m glyph_table
+</code></pre></div>
+<blockquote>
+<p>Example 3: 
+Render text from a file named input.svg in an SVG font with file name
+&quot;Fancy Text.svg&quot;, giving an absolute path to the font. This path is placed in
+quotation marks, since it contains a space. Save the resulting file as output.svg:
+(Example on Mac; paths may look different on other computers.)</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -o output.svg -F "~/Documents/AxiDraw/Fonts/Fancy Text.svg"
+</code></pre></div>
+<p><em>Name or path of default font</em></p>
+
+<p><strong>Syntax: [<code>-F</code>, <code>--font_face</code>] name_or_path</strong></p>
+
+<p>Name or path to use as the default font when rendering. This may be the &quot;short name&quot; 
+of an <a href="#included-fonts">included font</a>, or an absolute or relative path to an SVG font file.</p>
+
+<p>If you specify a path to a font file, all SVG font files located in the same folder (directory)
+as that font are available to Hershey Advanced for
+<a href="#automatic-name-mapping">automatic font name mapping</a>. You can read more about <a href="#about-font-substitution">stroke font substitution</a> and the <a href="#order-of-preference">order of preference</a> for font substitution elsewhere in this documentation.</p>
+
+<p>To generate a graphical table of available fonts &mdash; with both included fonts and others available for
+substitution &mdash; use the <code>font_table</code> option of <a href="#mode"><code>--mode</code></a>.</p>
+
+<p><strong>Default:</strong> HersheySans1, given by <code>font_face</code> in hershey_conf.py or your 
+specified <a href="#config"><code>config</code></a> file.</p>
+<h2 id='letter_spacing'>letter_spacing</h2>
+<blockquote>
+<div class="codetitle">letter_spacing</div>
+
+<p>Example 1: 
+Render text from a file named input.svg, and save the result as output.svg,
+with spacing between letters 120% of normal:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg --output_file output.svg --letter_spacing 120
+</code></pre></div>
+<blockquote>
+<p>Example 2: 
+The same, using short codes:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -o output.svg -L120
+</code></pre></div>
+<p><em>Override spacing between letters</em></p>
+
+<p><strong>Syntax: [<code>--letter_spacing</code>, <code>-L</code>] value</strong></p>
+
+<p>The <code>letter_spacing</code> value is expressed as a percentage of the normal horizontal
+spacing between letters. Adjusting the space between letters may be helpful in creating
+output that looks more &quot;handwritten&quot; than text with the default spacing.</p>
+
+<p>The default value, 100, gives the default (i.e., 100% of the default) spacing between letters.</p>
+
+<p>Allowed values: Integers from 1 to 400.</p>
+
+<p><strong>Default:</strong> 100, given by <code>letter_spacing</code> in hershey_conf.py or your 
+specified <a href="#config"><code>config</code></a> file.</p>
+<h2 id='word_spacing'>word_spacing</h2>
+<blockquote>
+<div class="codetitle">word_spacing</div>
+
+<p>Example 1: 
+Render text from a file named input.svg, and save the result as output.svg,
+with spacing between words enlarged to 150% of normal:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg --output_file output.svg --word_spacing 150
+</code></pre></div>
+<blockquote>
+<p>Example 2: 
+The same, using short codes:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -o output.svg -W150
+</code></pre></div>
+<p><em>Override spacing between words</em></p>
+
+<p><strong>Syntax: [<code>--word_spacing</code>, <code>-W</code>] value</strong></p>
+
+<p>The <code>word_spacing</code> value is expressed as a percentage of the normal horizontal
+spacing between words. It adjusts the width of the &quot;space&quot; character, which in practice
+adjusts the amount of horizontal gap between subsequent words. Adjusting this value 
+may be helpful in creating output that looks more &quot;handwritten&quot; than text with the default
+spacing.</p>
+
+<p>The default value, 100, gives the default (i.e., 100% of the default) width of the space character.</p>
+
+<p>Allowed values: Integers from 1 to 600.</p>
+
+<p><strong>Default:</strong> 100, given by <code>word_spacing</code> in hershey_conf.py or your 
+specified <a href="#config"><code>config</code></a> file.</p>
+<h2 id='enable_defects'>enable_defects</h2>
+<blockquote>
+<div class="codetitle">enable_defects</div>
+
+<p>Example 1: 
+Render text from a file named input.svg, and save the result as output.svg,
+with handwriting-like defects enabled:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg --output_file output.svg --enable_defects
+</code></pre></div>
+<blockquote>
+<p>Example 2: 
+The same, using short codes:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -Do output.svg
+</code></pre></div>
+<p><em>Enable handwriting-like defects</em></p>
+
+<p><strong>Syntax: [<code>--enable_defects</code>, <code>-D</code>]</strong></p>
+
+<p>Specify whether to enable the addition of handwriting-like defects to the text
+layout.</p>
+
+<p>By default, this option is disabled, and the five handwriting-like defect options
+(<a href="#leading_var"><code>leading_var</code></a>, <a href="#baseline_var"><code>baseline_var</code></a>, <a href="#indent_var"><code>indent_var</code></a>,
+<a href="#kern_var"><code>kern_var</code></a>, and <a href="#size_var"><code>size_var</code></a>) have no effect.</p>
+
+<p>Defects may be enabled by using the <code>--enable_defects</code> option (<code>-D</code>). It is a
+simple &quot;flag&quot; type argument, and takes no value argument.</p>
+
+<p>Note that the <code>enable_defects</code> option is internally disabled when the
+<a href="#mode"><code>mode</code></a> is set to <code>font_table</code> or <code>glyph_table</code>.</p>
+
+<p>To enable this option by default, edit hershey_conf.py or your 
+specified <a href="#config"><code>config</code></a> file and change the value
+of <code>enable_defects</code> from <code>False</code> to <code>True</code>.</p>
+<h2 id='leading_var'>leading_var</h2>
+<blockquote>
+<div class="codetitle">leading_var</div>
+
+<p>Example 1: 
+Render text from a file named input.svg, and save the result as output.svg,
+with handwriting-like defects enabled and leading variation of 50%:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -o output.svg --enable_defects --leading_var 50
+</code></pre></div>
+<blockquote>
+<p>Example 2: 
+The same, using short codes:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -o output.svg -Dl50
+</code></pre></div>
+<p><em>Variation in leading (text interline spacing)</em></p>
+
+<p><strong>Syntax: [<code>--leading_var</code>, <code>-l</code>] value</strong></p>
+
+<p>This value controls the variation in the spacing between subsequent text lines when 
+<a href="#enable_defects"><code>enable_defects</code></a> is enabled. (Interline spacing is often called <em>leading</em> in
+typography, after the blocks of lead metal used for this purpose in typesetting.)</p>
+
+<p>This is one of several &quot;handwriting-like defects&quot; that can help to make
+text appear more hand-written. This particular parameter affects how uniformly the 
+lines of text are vertically spaced within a block of text.</p>
+
+<p>For a visual example of the effect of this and the other &quot;defect&quot; parameters,
+please refer to the PDF Hershey Advanced and AxiDraw Merge User Guide.</p>
+
+<p>The default value, 15, gives a modest variation. Note that this parameter has
+no effect unless handwriting-like defects are enabled with the
+<a href="#enable_defects"><code>enable_defects</code></a> option.</p>
+
+<p>Allowed values: Integers from 0 to 100.</p>
+
+<p><strong>Default:</strong> 15, given by <code>leading_var</code> in hershey_conf.py or your 
+specified <a href="#config"><code>config</code></a> file.</p>
+<h2 id='baseline_var'>baseline_var</h2>
+<blockquote>
+<div class="codetitle">baseline_var</div>
+
+<p>Example 1: 
+Render text from a file named input.svg, and save the result as output.svg,
+with handwriting-like defects enabled and baseline variation of 35%:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -o output.svg --enable_defects --baseline_var 35
+</code></pre></div>
+<blockquote>
+<p>Example 2: 
+The same, using short codes:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -o output.svg -DB35
+</code></pre></div>
+<p><em>Variation in text baseline</em></p>
+
+<p><strong>Syntax: [<code>--baseline_var</code>, <code>-B</code>] value</strong></p>
+
+<p>This value controls the variation in text baseline, when <a href="#enable_defects"><code>enable_defects</code></a>
+is enabled. This is one of several &quot;handwriting-like defects&quot; that can help to make
+text appear more hand-written. This particular parameter affects how far above or below
+the default (horizontal) text baseline each character will appear.</p>
+
+<p>For a visual example of the effect of this and the other &quot;defect&quot; parameters,
+please refer to the PDF Hershey Advanced and AxiDraw Merge User Guide.</p>
+
+<p>The default value, 15, gives a modest variation. Note that this parameter has
+no effect unless handwriting-like defects are enabled with the
+<a href="#enable_defects"><code>enable_defects</code></a> option.</p>
+
+<p>Allowed values: Integers from 0 to 100.</p>
+
+<p><strong>Default:</strong> 15, given by <code>baseline_var</code> in hershey_conf.py or your 
+specified <a href="#config"><code>config</code></a> file.</p>
+<h2 id='indent_var'>indent_var</h2>
+<blockquote>
+<div class="codetitle">indent_var</div>
+
+<p>Example 1: 
+Render text from a file named input.svg, and save the result as output.svg,
+with handwriting-like defects enabled and indentation variation of 35%:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -o output.svg --enable_defects --indent_var 35
+</code></pre></div>
+<blockquote>
+<p>Example 2: 
+The same, using short codes:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -o output.svg -DI35
+</code></pre></div>
+<p><em>Variation in text indentation</em></p>
+
+<p><strong>Syntax: [<code>--indent_var</code>, <code>-I</code>] value</strong></p>
+
+<p>This value controls the variation in text indentation, when <a href="#enable_defects"><code>enable_defects</code></a>
+is enabled. This is one of several &quot;handwriting-like defects&quot; that can help to make
+text appear more hand-written. This particular parameter affects how the horizontal
+starting position of text lines align with each other.</p>
+
+<p>For a visual example of the effect of this and the other &quot;defect&quot; parameters,
+please refer to the PDF Hershey Advanced and AxiDraw Merge User Guide.</p>
+
+<p>The default value, 15, gives a modest variation. Note that this parameter has
+no effect unless handwriting-like defects are enabled with the
+<a href="#enable_defects"><code>enable_defects</code></a> option.</p>
+
+<p>Allowed values: Integers from 0 to 100.</p>
+
+<p><strong>Default:</strong> 15, given by <code>indent_var</code> in hershey_conf.py or your 
+specified <a href="#config"><code>config</code></a> file.</p>
+<h2 id='kern_var'>kern_var</h2>
+<blockquote>
+<div class="codetitle">kern_var</div>
+
+<p>Example 1: 
+Render text from a file named input.svg, and save the result as output.svg,
+with handwriting-like defects enabled and kerning variation of 35%:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -o output.svg --enable_defects --kern_var 35
+</code></pre></div>
+<blockquote>
+<p>Example 2: 
+The same, using short codes:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -o output.svg -DK35
+</code></pre></div>
+<p><em>Variation in text kerning</em></p>
+
+<p><strong>Syntax: [<code>--kern_var</code>, <code>-K</code>] value</strong></p>
+
+<p>This value controls the variation in text kerning, when <a href="#enable_defects"><code>enable_defects</code></a>
+is enabled. This is one of several &quot;handwriting-like defects&quot; that can help to make
+text appear more hand-written. This particular parameter affects spacing between subsequent
+letters. Higher amounts of variation make this spacing less consistent.</p>
+
+<p>For a visual example of the effect of this and the other &quot;defect&quot; parameters,
+please refer to the PDF Hershey Advanced and AxiDraw Merge User Guide.</p>
+
+<p>The default value, 15, gives a modest variation. Note that this parameter has
+no effect unless handwriting-like defects are enabled with the
+<a href="#enable_defects"><code>enable_defects</code></a> option.</p>
+
+<p>Allowed values: Integers from 0 to 100.</p>
+
+<p><strong>Default:</strong> 15, given by <code>kern_var</code> in hershey_conf.py or your 
+specified <a href="#config"><code>config</code></a> file.</p>
+<h2 id='size_var'>size_var</h2>
+<blockquote>
+<div class="codetitle">size_var</div>
+
+<p>Example 1: 
+Render text from a file named input.svg, and save the result as output.svg,
+with handwriting-like defects enabled and text size variation of 35%:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -o output.svg --enable_defects --size_var 35
+</code></pre></div>
+<blockquote>
+<p>Example 2: 
+The same, using short codes:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -o output.svg -DS35
+</code></pre></div>
+<p><em>Variation in text size</em></p>
+
+<p><strong>Syntax: [<code>--size_var</code>, <code>-S</code>] value</strong></p>
+
+<p>This value controls the variation in text size, when <a href="#enable_defects"><code>enable_defects</code></a>
+is enabled. This is one of several &quot;handwriting-like defects&quot; that can help to make
+text appear more hand-written. This particular parameter affects how much the size
+of characters is allowed to vary.</p>
+
+<p>For a visual example of the effect of this and the other &quot;defect&quot; parameters,
+please refer to the PDF Hershey Advanced and AxiDraw Merge User Guide.</p>
+
+<p>The default value, 15, gives a modest variation. Note that this parameter has
+no effect unless handwriting-like defects are enabled with the
+<a href="#enable_defects"><code>enable_defects</code></a> option.</p>
+
+<p>Allowed values: Integers from 0 to 100.</p>
+
+<p><strong>Default:</strong> 15, given by <code>size_var</code> in hershey_conf.py or your 
+specified <a href="#config"><code>config</code></a> file.</p>
+<h2 id='rand_seed'>rand_seed</h2>
+<blockquote>
+<div class="codetitle">rand_seed</div>
+
+<p>Example 1: 
+Render text from a file named input.svg, and save the result as out.svg,
+using settings from a configuration file called &quot;hershey_messy&quot; plus
+a specified random seed of 2302</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -f ~/axidraw/hershey_messy -o out.svg --rand_seed 2302
+</code></pre></div>
+<blockquote>
+<p>Example 2: 
+The same, using short codes:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -f ~/axidraw/hershey_messy -o out.svg -r2302
+</code></pre></div>
+<p><em>Random seed</em></p>
+
+<p><strong>Syntax: [<code>--rand_seed</code>, <code>-r</code>] value</strong></p>
+
+<p>Optional random seed, used in generating of handwriting-like defects.</p>
+
+<p>If default value (1) is left in place, a standard (typically time based) method
+will be used to select a random seed. However, you can override this and provide your
+own seed value in cases where it is necessary to use the same random seed repeatedly.</p>
+
+<p>If Hershey Advanced is called twice with the same random seed (other than the default value),
+it should produce the same output even when handwriting-like defects are enabled. An exception
+to this is when <a href="#scriptalizer-font-support">Scriptalizer fonts</a> are used; they typically
+generate a different result every time.  </p>
+
+<p>The <code>rand_seed</code> parameter has no effect
+unless handwriting-like defects are enabled with the
+<a href="#enable_defects"><code>enable_defects</code></a> option.</p>
+
+<p>Allowed values: Integers</p>
+
+<p><strong>Default:</strong> 1, given by <code>rand_seed</code> in hershey_conf.py or your 
+specified <a href="#config"><code>config</code></a> file.</p>
+<h2 id='preserve_text'>preserve_text</h2>
+<blockquote>
+<div class="codetitle">preserve_text</div>
+
+<p>Example 1: 
+Render text from a file named input.svg, and save the result as output.svg,
+preserving the original editable text:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg --output_file output.svg --preserve_text
+</code></pre></div>
+<blockquote>
+<p>Example 2: 
+The same, using short codes:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -po output.svg
+</code></pre></div>
+<p><em>Preserved editable text in SVG output</em></p>
+
+<p><strong>Syntax: [<code>--preserve_text</code>, <code>-p</code>]</strong></p>
+
+<p>Specify whether the original editable text will be preserved in the output document.</p>
+
+<p>By default, this option is disabled, and editable text is removed as part of
+the rendering process. Generally speaking, best practice is to leave this
+option disabled and to keep a copy of the original document when running htacli.
+None the less, using this option may be helpful in the process of developing and
+testing workflows.</p>
+
+<p>Editable text may be preserved by using the <code>--preserve_text</code> option (<code>-p</code>). It is a
+simple &quot;flag&quot; type argument, and takes no value argument.</p>
+
+<p>Note that the <code>preserve_text</code> option is internally disabled when the
+<a href="#mode"><code>mode</code></a> is set to <code>font_table</code> or <code>glyph_table</code>.</p>
+
+<p>To enable this option by default, edit hershey_conf.py or your 
+specified <a href="#config"><code>config</code></a> file  and change the value
+of <code>preserve_text</code> from <code>False</code> to <code>True</code>.</p>
+<h2 id='sample_text'>sample_text</h2>
+<blockquote>
+<div class="codetitle">sample_text</div>
+
+<p>Example: 
+Generate a font table, specifying the sample text to use:</p>
+</blockquote>
+<div class="highlight"><pre class="highlight plaintext"><code>htacli input.svg -o out.svg -m font_table -t "The quick brown fox jumps over the lazy dog"
+</code></pre></div>
+<p><em>Sample text to use when generating a font table</em></p>
+
+<p><strong>Syntax: [<code>--sample_text</code>, <code>-t</code>] value</strong></p>
+
+<p>Sample text to use when generating a font table in <a href="#font_table"><code>font_table</code></a> mode.</p>
+
+<p>Allowed values: A text string</p>
+
+<p><strong>Default:</strong> &quot;The five boxing wizards jump quickly&quot;, given by <code>sample_text</code> in hershey_conf.py or your 
+specified <a href="#config"><code>config</code></a> file.</p>
+<h1 id='about-font-substitution'>About font substitution</h1>
+<p>Hershey Advanced works by performing font substitution, starting with the text
+in your document and replacing it with paths generated from the characters in
+the selected SVG font.</p>
+
+<p>Hershey Advanced <em>does not</em> convert outline fonts into stroke fonts, nor does it
+convert other fonts into SVG format. Its function is to replace the text
+in your document with paths from the selected SVG font.</p>
+<h2 id='about-svg-fonts'>About SVG fonts</h2>
+<p>Hershey Advanced uses fonts in the <a href="https://www.w3.org/TR/SVG11/fonts.html">SVG font format</a>.
+While SVG fonts are one of the few types that support stroke-based characters, it is important
+to note that converting an outline font to SVG format does not convert it to a stroke based
+font. (Indeed, most SVG fonts are actually outline fonts.) </p>
+<h2 id='using-included-fonts'>Using included fonts</h2>
+<p>To use an SVG font included with the Hershey Advanced distribution,
+use the &quot;short name&quot; of that font with the <a href="#font_face"><code>font_face</code></a> option
+or set the <a href="#font_face"><code>font_face</code></a> in a configuration file and use the <a href="#config"><code>config</code></a>
+option.</p>
+
+<p>When you do so, this becomes the default font used when rendering text.</p>
+
+<p>A list of includued fonts and their short names is available <a href="#included-fonts">here</a>.</p>
+<h2 id='using-external-fonts'>Using external fonts</h2>
+<p>To use an external SVG font -- one not included with the distribution -- use
+the absolute or relative path to that font with the <a href="#font_face"><code>font_face</code></a>
+option or set the <a href="#font_face"><code>font_face</code></a> in a configuration file and use the <a href="#config"><code>config</code></a>
+option.</p>
+
+<p>When you do so, this becomes the default font used when rendering text.</p>
+<h2 id='automatic-name-mapping'>Automatic name mapping</h2>
+<p>In addition to using a single SVG font for substitution, you can also use
+font name mapping to automatically use specific stroke fonts in place of
+specific font faces. This can be helpful in automated workflows and allows
+text to be rendered with multiple SVG fonts within the same document.</p>
+
+<p>If there is an available SVG font with name matching that of the font for a given
+text element in the input SVG document, that font will be used when rendering the text
+element. For example, if a text element
+in the input SVG document is set in font &quot;FancyScript&quot; and there is an available
+font file with name FancyScript.svg, then FancyScript.svg will be used to render
+the text.</p>
+
+<p>For an SVG font to be &quot;available&quot; for automatic font name mapping, it must be located 
+in the same folder (directory) as the default font selected via the
+<a href="#font_face"><code>font_face</code></a>) option.</p>
+
+<p>Automatic font name mapping is always active, and always takes precedence over
+the default font selection.</p>
+<h2 id='order-of-preference'>Order of preference</h2>
+<p>Order of preference for SVG font substitution is as follows:</p>
+
+<p><strong>1</strong>: Automatic font name mapping will be used on a given text element if the
+text is set in a font with a name matching that of an available SVG font.</p>
+
+<p><strong>2</strong>: Otherwise (if there is no SVG font available matching the name of the font
+for a given block of text), the font selected with the <a href="#font_face"><code>font_face</code></a>
+CLI option will be used, if it is available.</p>
+
+<p><strong>3</strong>: The next fallback font is given by the value of <a href="#font_face"><code>font_face</code></a> in the
+configuration file that is specified with <a href="#config"><code>config</code></a>.</p>
+
+<p><strong>4</strong>: If a custom configuration file is not specified, the value of <a href="#font_face"><code>font_face</code></a>
+in the default hershey_conf.py configuration file will be used, normally &quot;HersheySans1&quot;.</p>
+<h2 id='tips'>Tips</h2>
+<p>Automatic font name mapping can be used to render different text elements with different
+SVG font faces. You can even rename a font &mdash; either your own custom one or one
+of the bundled ones &mdash; to match the name of a font that you&#39;re using. For 
+example, if you rename a script font to &quot;Helvetica.svg&quot;, then all text in
+Helvetica will be replaced with that SVG font. </p>
+
+<p>To use one of the built-in fonts as a default font within
+an external folder used for automatic font name mapping, copy that SVG font file
+into the external folder.</p>
+<h2 id='limitations'>Limitations</h2>
+<p>This software renders text into non-editable paths, generated from the
+character geometry of SVG fonts. Once you have rendered the text, the resulting
+paths can be edited with path editing tools in programs like Inkscape,
+but not with text editing tools in Inkscape, nor by editing text within the
+SVG file itself programmatically or in a text editor</p>
+
+<p>Since this extension works by a process of font substitution, text spanning a
+single line will generally stay that way, whereas text flowed in a box (that
+may span multiple lines) may be re-flowed from scratch. Style information such
+as text size and line spacing can be lost in some cases.</p>
+<h1 id='scriptalizer-font-support'>Scriptalizer font support</h1>
+<p>Certain commercial stroke fonts from
+<a href="https://www.quantumenterprises.co.uk/slf">Quantum Enterprises</a> support a feature
+called &quot;Scriptalizer&quot; that performs automatic character substitution so that the
+output text can use more than one glyph, in different places, to represent the
+same character. This can improve the &quot;realism&quot; in handwriting-like applications.</p>
+
+<p>If you are using Scriptalizer-compatible SVG fonts from Quantum Enterprises,
+text in those fonts will <em>automatically</em> be fed and processed through the
+Scriptalizer web service, immediately before rendering into paths.</p>
+
+<p>Quantum Enterprises fonts are sold in a matched pair of an SVG font along with
+a matching TrueType (TTF) outline font. We recommend that you take advantage
+of this, and use automatic font name mapping with these fonts.</p>
+
+<p>Some things to note about the Scriptalizer support feature:</p>
+
+<p><strong>1</strong>: This feature is only used when the SVG font that will be used to render text
+is from Quantum Enterprises. It is not active in any other circumstance.</p>
+
+<p><strong>2</strong>: The text that you are rendering will be sent in a standard encrypted web
+request (HTTPS POST) to the Scriptalizer API server.
+This process requires that you have an active and working internet connection.
+If you do not have an active and working internet connection, no Scriptalizer
+substitution is performed.</p>
+
+<p><strong>3</strong>: Scriptalizer error messages are normally muted. If (for example) there is no
+internet connection, or if your font is unrecognized by the Scriptalizer API,
+no error message will be produced. The Hershey Advanced software will
+work normally, with the exception that no Scriptalizer substitution is
+performed. If you wish it to report errors, you can edit your configuration file,
+to change the <code>script_quiet</code> option from <code>True</code> to <code>False</code>.</p>
+
+<p><strong>4</strong>: Scriptalizer support can be disabled by editing your configuration file 
+and changing the <code>script_enable</code> option from <code>True</code> to <code>False</code>.</p>
+
+<p><strong>5</strong>: The Scriptalizer can optionally add &quot;mistakes&quot; to the text at some given
+rate. By default, that rate is set to <em>zero</em> (no mistakes) by the value of the
+<code>script_mistakes</code> parameter in the configuration file, and can be edited if you would
+like to enable mistakes.</p>
+
+<p><strong>6</strong>: The Scriptalizer API uses variations that have a pseudorandom component and
+are independent of the <code>rand_seed</code> parameter. If you are using fonts with
+Scriptalizer support, subsequent rendering of the same input will typically
+give different results.</p>
+<h1 id='included-fonts'>Included fonts</h1>
+<p>A curated set of SVG fonts are included with Hershey Advanced. These fonts can be selected
+as the default font for rendering by using one of the &quot;shortnames&quot; from the tables below
+as the <a href="#font_face"><code>font_face</code></a> on the command line or in your active configuration file.</p>
+
+<p>You can see previews of these fonts in the appendix to the main
+Hershey Advanced and AxiDraw Merge User Guide. Credits for these fonts and previews
+are also available online in our public
+<a href="https://gitlab.com/oskay/svg-fonts">SVG Fonts</a> repository.</p>
+
+<p>To generate a graphical table of available fonts &mdash; with both included fonts
+and others available for substitution &mdash; use the <a href="#font_table"><code>font_table</code></a> feature.</p>
+<h2 id='handwriting-like-fonts'>Handwriting-like fonts</h2>
+<p>Recommended handwriting-like fonts included with the Hershey Advanced distribution
+are as follows:</p>
+
+<table><thead>
+<tr>
+<th>shortname</th>
+<th>Full font name</th>
+</tr>
+</thead><tbody>
+<tr>
+<td>EMSAllure</td>
+<td>EMS Allure</td>
+</tr>
+<tr>
+<td>EMSBird</td>
+<td>EMS Bird</td>
+</tr>
+<tr>
+<td>EMSBirdSwashCaps</td>
+<td>EMS Bird Swash Caps</td>
+</tr>
+<tr>
+<td>EMSBrush</td>
+<td>EMS Brush</td>
+</tr>
+<tr>
+<td>EMSCapitol</td>
+<td>EMS Capitol</td>
+</tr>
+<tr>
+<td>EMSCasualHand</td>
+<td>EMS Casual Hand</td>
+</tr>
+<tr>
+<td>EMSDecorousScript</td>
+<td>EMS Decorous Script</td>
+</tr>
+<tr>
+<td>EMSDelight</td>
+<td>EMS Delight</td>
+</tr>
+<tr>
+<td>EMSDelightSwashCaps</td>
+<td>EMS Delight Swash Caps</td>
+</tr>
+<tr>
+<td>EMSElfin</td>
+<td>EMS Elfin</td>
+</tr>
+<tr>
+<td>EMSFelix</td>
+<td>EMS Felix</td>
+</tr>
+<tr>
+<td>EMSInvite</td>
+<td>EMS Invite</td>
+</tr>
+<tr>
+<td>EMSLeague</td>
+<td>EMS League</td>
+</tr>
+<tr>
+<td>EMSLittlePrincess</td>
+<td>EMS Little Princess</td>
+</tr>
+<tr>
+<td>EMSNeato</td>
+<td>EMS Neato</td>
+</tr>
+<tr>
+<td>EMSPancakes</td>
+<td>EMS Pancakes</td>
+</tr>
+<tr>
+<td>EMSPepita</td>
+<td>EMS Pepita</td>
+</tr>
+<tr>
+<td>EMSQwandry</td>
+<td>EMS Qwandry</td>
+</tr>
+<tr>
+<td>EMSSociety</td>
+<td>EMS Society</td>
+</tr>
+<tr>
+<td>EMSSwiss</td>
+<td>EMS Swiss</td>
+</tr>
+<tr>
+<td>EMSTech</td>
+<td>EMS Tech</td>
+</tr>
+</tbody></table>
+<h2 id='additional-fonts'>Additional fonts</h2>
+<p>Additional stroke fonts included with the Hershey Advanced distribution are as follows:</p>
+
+<table><thead>
+<tr>
+<th>shortname</th>
+<th>Full font name</th>
+</tr>
+</thead><tbody>
+<tr>
+<td>EMSHerculean</td>
+<td>EMS Herculean</td>
+</tr>
+<tr>
+<td>EMSMistyNight</td>
+<td>EMS Misty Night</td>
+</tr>
+<tr>
+<td>EMSNixish</td>
+<td>EMS Nixish</td>
+</tr>
+<tr>
+<td>EMSNixishItalic</td>
+<td>EMS Nixish Italic</td>
+</tr>
+<tr>
+<td>EMSOsmotron</td>
+<td>EMS Osmotron</td>
+</tr>
+<tr>
+<td>EMSReadability</td>
+<td>EMS Readability</td>
+</tr>
+<tr>
+<td>EMSReadabilityItalic</td>
+<td>EMS Readability Italic</td>
+</tr>
+<tr>
+<td>HersheySans1</td>
+<td>Hershey Sans 1-stroke</td>
+</tr>
+<tr>
+<td>HersheySansMed</td>
+<td>Hershey Sans medium</td>
+</tr>
+<tr>
+<td>HersheySerifMed</td>
+<td>Hershey Serif medium</td>
+</tr>
+<tr>
+<td>HersheySerifMedItalic</td>
+<td>Hershey Serif medium italic</td>
+</tr>
+<tr>
+<td>HersheySerifBold</td>
+<td>Hershey Serif bold</td>
+</tr>
+<tr>
+<td>HersheySerifBoldItalic</td>
+<td>Hershey Serif bold italic</td>
+</tr>
+<tr>
+<td>HersheyScript1</td>
+<td>Hershey Script 1-stroke</td>
+</tr>
+<tr>
+<td>HersheyScriptMed</td>
+<td>Hershey Script medium</td>
+</tr>
+<tr>
+<td>HersheyGothEnglish</td>
+<td>Hershey Gothic English</td>
+</tr>
+<tr>
+<td>HersheyGothGerman</td>
+<td>Hershey Gothic German</td>
+</tr>
+<tr>
+<td>HersheyGothItalian</td>
+<td>Hershey Gothic Italian</td>
+</tr>
+</tbody></table>
+<h1 id='api-changelog'>API Changelog</h1>
+<p>Revision Notes: Changes affecting API</p>
+
+<p><strong>v 5.7 (2024-01)</strong></p>
+
+<p>Maintenance release; changes to packaging for Hershey Advanced API.</p>
+
+<p><strong>v 5.6.1 (2023-12)</strong></p>
+
+<p>Maintenance release: Adds Python 3.12, drop 3.7. Python 3.8 - 3.12 are now supported.</p>
+
+<p><strong>v 5.6 (2023-09)</strong></p>
+
+<p>New feature: If a font contains alternate glyphs (e.g., &quot;A&quot;, &quot;A.ss01&quot;, A.ss02&quot; for the
+letter &quot;A&quot;), randomly select between them. New parameter <code>random_alt</code> (default <code>True</code>) 
+in the config file controls it.</p>
+
+<p>Glyph tables now automatically scale to width of the SVG document.</p>
+
+<p>Last version to support Python 3.7.</p>
+
+<p><strong>v 5.5 (2023-05)</strong></p>
+
+<p>Rendered text objects now more closely match the original &quot;Z&quot; (stacking) position
+of their source text elements. </p>
+
+<p><strong>v 5.3 (2022-11)</strong></p>
+
+<p>Simplified installation and upgrade instructions.</p>
+
+<p>Add support for Python 3.11. Python 3.7 - 3.11 are now supported.</p>
+
+<p><strong>v 5.1 (2022-07)</strong></p>
+
+<p>Added new <a href="#leading_var"><code>leading_var</code></a> text defect, varying interline spacing.
+Reduced maximum indent possible on first line of a text block.</p>
+
+<p><strong>v 5.0 (2022-06)</strong></p>
+
+<p>Version 5.0 revises the text layout engine to better ensure that text within
+flowed text blocks stays within the horizontal limits of those text blocks.
+For example, text indent defects are always positive, <em>into</em> the text block,
+rather than allowing text to move out of the text block. Rebalanced the magnitude
+and behavior of each of the four defects as part of this change.</p>
+
+<p>Drop support for Python 3.6. Python 3.7 - 3.10 are now supported.</p>
+
+<p><strong>v 4.4.0 (2021-11)</strong></p>
+
+<p>This release is the first to include the Hershey Advanced Python module; please
+see the separate documentation for that.</p>
+
+<p>When no <a href="#rand_seed"><code>rand_seed</code></a> is given, use the system method for generating
+a random seed, typically based on system time. Previous versions used a factor
+based on system time, rather than the default system method.</p>
+
+<p>Changed layout of graphical font table output; no change to API.</p>
+
+<p><strong>v 4.3.0 (2021-10-12)</strong></p>
+
+<p>Breaking change: The <a href="#rand_seed"><code>rand_seed</code></a> option now takes an integer,
+not floating point, input.</p>
+
+<p>Additionally:</p>
+
+<ul>
+<li>Minor updates for compatibility with AxiDraw software version 3.0.</li>
+<li>New <a href="#special-commands"><code>htacli --version</code></a> command</li>
+<li>Added upgrade instructions to the <a href="#installation">installation instructions</a>.</li>
+</ul>
+
+<p><strong>v 4.2.0 (2021-08-18)</strong></p>
+
+<p>General bugfix release with a large number of improvements to general text
+handling, including improved support for SVG 2 style flowed text.</p>
+
+<p>Python versions 3.6 - 3.10 are now supported, adding 3.10 and dropping 3.5.</p>
+
+<p><strong>v 4.1.0 (2020-10-20)</strong></p>
+
+<p>Significant, breaking changes to option names and syntax, for clarity, consistency,
+and compatibility, and planned future changes. If you are updating from an existing
+installation, we recommend that you review the description of each option in
+this documentation for the new option names, syntax, and behavior.</p>
+
+<p>Summary of changes:</p>
+
+<ul>
+<li>Changed command line argument parser format</li>
+<li>Streamlined font selection process</li>
+<li>Changed names of most input parameters</li>
+<li>Added short names for input parameters</li>
+<li>Boolean input parameters have been changed to input flags</li>
+<li>Documentation rewritten and greatly expanded</li>
+</ul>
+<h1 id='copyright'>Copyright</h1>
+<p>Copyright 2024 Windell H. Oskay, Evil Mad Science LLC
+All rights reserved. </p>
+
+      </div>
+      <div class="dark-box">
+      </div>
+    </div>
+  </body>
+</html>

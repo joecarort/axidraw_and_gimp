@@ -1,0 +1,17 @@
+README.txt
+pyproject.toml
+setup.py
+htacli/__init__.py
+htacli/__main__.py
+htacli/hta_cli.py
+htacli/utils.py
+htacli.egg-info/PKG-INFO
+htacli.egg-info/SOURCES.txt
+htacli.egg-info/dependency_links.txt
+htacli.egg-info/entry_points.txt
+htacli.egg-info/requires.txt
+htacli.egg-info/top_level.txt
+test/test_htacli/__init__.py
+test/test_htacli/test_hta_cli.py
+test/test_htacli/test_utils.py
+test/test_htacli/test_utils_hta.py
